@@ -1,1413 +1,1413 @@
 {
-  "fetched_at": "2026-11-23T15:30:05Z",
+  "fetched_at": "2026-11-30T16:22:43Z",
   "source": "squid-api.tjek.com",
   "offers": [
     {
-      "heading": "ØGO økologiske æg",
-      "price": 30,
+      "heading": "Ølmarked",
+      "price": 55,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Faxe Kondi eller Pepsi Max sodavand",
-      "price": 10,
+      "heading": "Coca-Cola, Fanta eller Squash sodavand",
+      "price": 9,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Ovnklar dansk flæskesteg",
-      "price": 16.95,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Matilde kakao-skummetmælk",
-      "price": 7,
-      "store": "Netto",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "KiMs chips",
-      "price": 12,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Linie Aquavit, Baileys saltkaramel eller pistacie",
-      "price": 99,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Dansk hel kylling eller hakket kyllingekød 7-10%",
-      "price": 49,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Arla Protein drik",
-      "price": 12,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Faxe Kondi eller Pepsi Max sodavand",
+      "heading": "Svansø nødder eller mandler",
       "price": 75,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Kyllingebrystfilet",
-      "price": 25,
+      "heading": "Dansk nakkefilet eller ribbenssteg",
+      "price": 19.95,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Cheasy yoghurt",
-      "price": 8,
-      "store": "Netto",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Godt papir",
-      "price": 10,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Monster Energy eller Coca-Cola",
+      "heading": "Taffel Akvavit, Brøndums snaps eller Baileys",
       "price": 79,
       "store": "Netto",
-      "run_from": "2026-10-31T23:00:00+0000",
-      "run_till": "2026-11-30T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Flæsk i skiver, Netto hakket grisekød 8-12% eller nakkekoteletter",
+      "heading": "Mou suppe",
+      "price": 25,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Netto hakket grise- og kalvekød 8-12% eller julemedister",
+      "price": 20,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Cheasy skyr",
       "price": 19,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Bådsmand grønlandske rejer, koldrøget eller gravad laks",
-      "price": 30,
+      "heading": "Taffel chips",
+      "price": 10,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Steff Houlberg pølser",
-      "price": 25,
+      "heading": "Sæby makrel",
+      "price": 8.97,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Panerede fiskefileter eller grønlandske rejer",
+      "heading": "Kohberg brød",
+      "price": 9,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Dansk kyllingefilet, -inderfilet eller -lårfilet",
+      "price": 69,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Merrild original formalet kaffe 3-pak",
+      "price": 99,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "1-Enkelt Bitter, Captain Morgan, Smirnoff vodka, Gordons gin, Johnnie Walker eller Råstoff",
+      "price": 109,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Salling Princip marineret, krydder eller karrysild",
       "price": 29,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Cremefine madlavning eller piske",
-      "price": 8,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "A+ flydende vaskemiddel, Dunlet skyllemiddel, Vanish eller pods",
-      "price": 49,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Andoni italiensk pizza",
+      "heading": "Næmt risengrød eller risalamande",
       "price": 20,
       "store": "Netto",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Mutti tomater",
-      "price": 8,
+      "heading": "Gravad, kold- eller varmrøget laks",
+      "price": 19,
       "store": "Netto",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Zendium",
+      "heading": "Panerede rødspættefileter",
       "price": 45,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Brunchy bacon i skiver",
-      "price": 5.97,
+      "heading": "Lavazza ORO helbønner",
+      "price": 129,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Dansk svinemørbrad",
-      "price": 79,
+      "heading": "Grana Padano eller Zanetti Parmigiano Reggiano Flakes",
+      "price": 32,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Athena græsk yoghurt",
-      "price": 25,
+      "heading": "Hakket dansk kyllingekød 3-7%",
+      "price": 40,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Arla Lactofree mælk",
-      "price": 14,
+      "heading": "Langelænder storkøbspølser",
+      "price": 35,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Netto hakket oksekød 14-18%",
-      "price": 30,
+      "heading": "Buko flødeost eller Puck labneh",
+      "price": 10,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Schulstad Signaturbrød",
+      "heading": "Netto hakket oksekød 8-12%",
+      "price": 35,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Kohberg Bagerens Bedste rugbrød eller Pågen Levain brød",
       "price": 20,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "God Morgen juice",
+      "heading": "Breakfast from Bell's mysli eller granola",
+      "price": 20,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Salling Princip økologiske æbleskiver",
+      "price": 25,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "H.C. Andersen eventyroste eller Président dessertoste",
+      "price": 25,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Castillo de Maria eller Diamond Hill Bag-in-Box",
+      "price": 89,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Smirnoff Ice eller Thisted Bryghus juleøl",
+      "price": 10,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Neophos opvasketabs",
+      "price": 99,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Cheasy eller Riberhus skiveost",
+      "price": 24,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Harvest Best grøntsager",
+      "price": 10,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Gevalia original formalet kaffe 3-pak",
+      "price": 99,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Wasa fuldkornskiks eller knækbrød",
       "price": 15,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Grønnelund eller Mammen skæreost",
-      "price": 39,
+      "heading": "Bistronne andelår eller -bryst",
+      "price": 15,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Pågen brød",
-      "price": 14,
+      "heading": "Rahbek indbagte rejer, laks eller sej",
+      "price": 10,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Cheasy hytteost eller revet mozzarella",
-      "price": 12,
+      "heading": "Løgismose hel kylling",
+      "price": 99,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Den Grønne Slagter pålæg eller kalkunbacon",
+      "price": 10,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Netto fersk laksestykke",
+      "price": 89,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Ranch steak",
+      "price": 49,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Tulip bacon postej",
+      "price": 10,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Bådsmand varmrøget laks eller polar rejer",
+      "price": 29,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Glyngøre tun",
+      "price": 10,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Libresse eller Tena",
+      "price": 29,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
       "heading": "Curré gløgg",
       "price": 25,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Solero eller Magnum iskasse",
-      "price": 27,
-      "store": "Netto",
-      "run_from": "2026-10-31T23:00:00+0000",
-      "run_till": "2026-11-30T22:59:59+0000"
-    },
-    {
-      "heading": "Netto hakket grise- og kalvekød 4-7% eller danske koteletter",
-      "price": 25,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Mucho Mas, Lindemans eller Il Capolavoro Appassimento Bag-in-Box",
-      "price": 109,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Marabou chokolade",
-      "price": 14,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Bistronne kyllingemarked",
-      "price": 10,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Pama grødris",
-      "price": 15,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Peter Larsen Kaffe blanding 66 formalet kaffe",
-      "price": 35,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "ØGO økologiske spisemodne avocadoer",
-      "price": 25,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "AMA flydende, bagning eller stegning",
-      "price": 10,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Gevalia eller Café Noir instant kaffe",
-      "price": 65,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Løgismose økologisk skyr",
-      "price": 25,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Pålækker pålæg eller salami-hapser",
-      "price": 10,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Amo brødblanding eller Gluten mel",
-      "price": 15,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Stryhns postej eller julesylte",
-      "price": 20,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Quaker Cruesli",
-      "price": 25,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Lillebror ostehaps",
-      "price": 25,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Blossa gløgg Bag-in-Box",
-      "price": 89,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "ØGO økologiske æbleskiver",
-      "price": 20,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "K-Salat pålægssalat",
-      "price": 14,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Små shots",
-      "price": 60,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Peter Larsen Kaffe eller Café Noir formalet kaffe",
-      "price": 55,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "La Campagna udenlandske specialiteter",
-      "price": 10,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Kettle Cooked chips",
-      "price": 9,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Danske æbler",
-      "price": 12,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Luksus gløgg med rom",
-      "price": 39,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "AXA gold original müsli",
-      "price": 29,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Fersk laksestykke",
-      "price": 45,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Agurk",
+      "heading": "Danske gulerødder",
       "price": 5,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Klovborg skiveost",
-      "price": 20,
+      "heading": "Kronelys",
+      "price": 35,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Philadelphia",
-      "price": 12,
+      "heading": "Salling Princip pizza",
+      "price": 39,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Monster Energy",
-      "price": 14,
+      "heading": "Launis rejer",
+      "price": 35,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Super Kræs kebab",
-      "price": 29,
+      "heading": "Innocent- juice, ingerfær shots eller kokosvand",
+      "price": 24,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Proteinbar",
-      "price": 16,
-      "store": "Netto",
-      "run_from": "2026-10-31T23:00:00+0000",
-      "run_till": "2026-11-30T22:59:59+0000"
-    },
-    {
-      "heading": "Amper Energy",
-      "price": 4,
-      "store": "Netto",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Dansk snaps gylden",
-      "price": 59,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Heinz mayonnaise",
-      "price": 9,
-      "store": "Netto",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Nordmann- eller nobilisgran",
-      "price": 18,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Selaks, Castel del Lago, Montgras Organic, The Wild Life eller Borgo al Pascolo",
-      "price": 50,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Kyllingeunderlår",
-      "price": 25,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Hello Sensitive vådservietter",
+      "heading": "Salatmesteren pålægssalat",
       "price": 8,
       "store": "Netto",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Dolmio eller Ben's sauce",
-      "price": 20,
+      "heading": "Kohberg solsikke rugbrød",
+      "price": 9,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Bettini pasta",
-      "price": 12,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Harboe øl",
-      "price": 2.5,
-      "store": "Netto",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Powermaker-batterier",
-      "price": 18,
-      "store": "Netto",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Bodylab whey",
-      "price": 139,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Piccardo & Savoré ekstra jomfruolivenolie",
-      "price": 69,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Pringles chips",
-      "price": 15,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Ollineo solsikke- eller rapsolie",
-      "price": 15,
-      "store": "Netto",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Skagen fiskefrikadeller eller Lykkeberg sild",
-      "price": 29,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Anthon Berg guldæske",
-      "price": 60,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Blossa gløgg",
-      "price": 50,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Toffifee",
-      "price": 22,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Royal Pilsner eller Classic",
-      "price": 89,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Løgismose pesto, hummus, aioli eller haydari",
-      "price": 20,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Salling Princip medjoul dadler",
-      "price": 55,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Spiralkalender 2027",
-      "price": 25,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Salling Princip andebryst",
+      "heading": "Løgismose confiteret andelår",
       "price": 49,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Launis marineret eller kryddersild",
-      "price": 14,
+      "heading": "H.C. Andersen skæreost eller Them juleost",
+      "price": 99,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Ajax, Vel opvask eller Domestos WC sticks",
+      "heading": "Vel opvaskemiddel eller Brait toiletblokke",
+      "price": 10,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Fitness Pharma Special Edition",
+      "price": 65,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "AMA madlavning",
+      "price": 8,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Merrild eller Gevalia original formalet kaffe",
+      "price": 99,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Svansø XL tørret frugt",
+      "price": 59,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Danske løg",
+      "price": 5,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Kitchen Joy gyoza eller Næmt chili cheese tops",
+      "price": 20,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Dansk flæsk i skiver",
+      "price": 49,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Biotex flydende vaskemiddel",
+      "price": 65,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Premieur panerede rødspættefileter",
+      "price": 45,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Actimel 8-pak eller Danonino 12-pak",
       "price": 25,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Løgismose suppe",
+      "heading": "Karolines Køkken sauce",
+      "price": 15,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Salling Princip salsiccia",
       "price": 25,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
       "heading": "Bistronne peking and",
+      "price": 89,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Netto julemedister",
+      "price": 20,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Garnier micellar water, Head & Shoulders eller Elvital shampoo",
+      "price": 59,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Ajax rengøring eller Ultra Clean svampe",
+      "price": 20,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Nordmann- eller Nobilisgran",
+      "price": 18,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Løgismose frilandsberberiand",
+      "price": 299,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Salling Princip grønlandske rejer",
+      "price": 59,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Velsmag oksekød i tern",
+      "price": 55,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Pågen frokoststykker",
+      "price": 12.37,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Tulip pulled pork",
+      "price": 39,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Cheasy yoghurt",
+      "price": 12,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Art of the refill, Uno Grande Appassimento eller Frigate Cove",
+      "price": 45,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "H.C. Andersen skæreost",
       "price": 99,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Cheese Makers Treasures skiveost",
-      "price": 9.97,
+      "heading": "Launis marineret eller kryddersild",
+      "price": 12,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Kyllingestrimler af lårkød",
+      "heading": "Graasten mayonnaise eller remoulade",
+      "price": 12,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Leffe eller Hoegaarden øl",
+      "price": 20,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Hjemmesko",
+      "price": 59,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Samsø kartofler",
+      "price": 18,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Starbucks kaffekapsler",
+      "price": 32,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Colgate tandpasta",
       "price": 25,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Marineret flap meat steak af okse",
+      "heading": "Grimbergen Noel",
+      "price": 28,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "To øl julesovs",
+      "price": 12,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Baron de Ley Gran Reserva, Elettra, Francois Martenot Bourgogne, Guigal Cuvée, Kung Fu Girl, Pago de Fuentecojo Tinto eller Pulpo Albarino",
+      "price": 79,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Salatmesteren pålægssalat",
+      "price": 10,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "H. C. Andersen Klods Hans specialost",
+      "price": 25,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Harvest Best perlekartofler",
+      "price": 12,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Bellafonde marmelade squeeze",
+      "price": 18,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "ØGO økologisk dansk hvidkål",
+      "price": 15,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Pink Lady æbler",
+      "price": 20,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Kohberg Bagerens Bedste rugbrød",
+      "price": 20,
+      "store": "Netto",
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "Koteletter eller hakket grisekød 4-7%",
       "price": 49,
       "store": "Netto",
-      "run_from": "2026-10-31T23:00:00+0000",
-      "run_till": "2026-11-30T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
-      "heading": "Velsmag rødspættefilet",
-      "price": 69,
+      "heading": "Samsø økologiske survarer",
+      "price": 17,
       "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Kleenex",
-      "price": 10,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Fitness Pharma kosttilskud",
-      "price": 85,
-      "store": "Netto",
-      "run_from": "2026-11-20T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Coca-Cola, Tuborg eller Fanta",
-      "price": 2.5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Cheasy skyr eller PUCK græskinspireret yoghurt",
-      "price": 22,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Brød",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Pepsi Max eller Faxe Kondi",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Pågen eller Signatur brød",
-      "price": 15,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Amanda Fiskefilet, pulled laks, varmrøget makrel eller alaskasej",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Hakket dansk oksekød 15-18%",
-      "price": 29,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Fiskemandens Sild eller stegte sild",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "1-Enkelt bitter, Gammel Dansk, Aalborg fad lageret, Jägermeister, Brøndums eller Nordsø bitter",
-      "price": 99,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Danske kyllingelår",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Dansk mørbrad af gris",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Karolines Køkken eller Cheasy mozzarella",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Haribo Slik",
-      "price": 5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Graasten Mayonnaise, remoulade eller dressing",
-      "price": 12,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Heinz Ketchup eller mayonnaise",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-27T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
     },
     {
       "heading": "REMA 1000 Dansk ovnklar flæskesteg",
+      "price": 6.95,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Schulstad Brød",
+      "price": 15,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Kærgården",
+      "price": 10,
+      "store": "REMA 1000",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Karen Volf Æbleskiver",
+      "price": 20,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Tuborg eller Carlsberg øl",
+      "price": 3.5,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Naturli' Havredrik, mandeldrik, havrekakaodrik, smørbar eller block",
+      "price": 12,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "BKI Formalet eller instant kaffe",
+      "price": 33,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Modena Italiensk pizza",
+      "price": 20,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Arla sødmælk eller Karolines Køkken creme fraiche 18%",
+      "price": 12,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Hakket dansk grise- og kalvekød, kyllingekød eller Frilandsgris skinkekød",
+      "price": 29,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Dansk ovnklar ribbenssteg",
       "price": 39.95,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "REMA 1000 Hele bønner",
-      "price": 99,
+      "heading": "Lavazza eller Merrild hele kaffebønner",
+      "price": 129,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Café Noir, Gevalia, Lavazza Oro, Illy Beans, Merrild kaffe eller Merrild instant",
-      "price": 59,
+      "heading": "Pama Grødris",
+      "price": 10,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Anthon Berg, Ferrero Rocher, Lindt Lindor, Eliza eller Møn chokoladeæske",
-      "price": 99,
+      "heading": "Kartofler",
+      "price": 10,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "REMA 1000 Dansk kylling",
+      "price": 25,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Andebryst eller andelår",
+      "price": 20,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Hel and",
+      "price": 79,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Harboe sodavand",
+      "price": 2,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Rønbjerg Is Dansk flødeis",
       "price": 29,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Harboe øl",
-      "price": 2.5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Ren rå marcipan",
+      "heading": "Risengrød, gule ærter, grønlangkål, risalamande eller tarteletfyld",
       "price": 20,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Confiteret andebryststeg",
+      "heading": "Norsk Linieaquavit",
       "price": 99,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Hakket dansk grisekød 8-12% eller medister",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Kikærter, bønner eller tomater",
-      "price": 5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Grisekæber, REMA 1000 kalveschnitzler, osso buco eller tykstegsbøffer",
-      "price": 59,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Sushi- eller tapassnacks",
-      "price": 15,
-      "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Haribo Slik",
-      "price": 5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "Stryhn's Postej eller sylte",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "KiMs Chips eller snacks",
-      "price": 10,
+      "price": 14,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Jensens eller K-Salat sauce",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Odense Blød nougat eller overtræk",
-      "price": 25,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Humlum Pizzadej",
+      "heading": "Steff Houlberg Bacon i skiver",
       "price": 5,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "A+ vaskekapsler, vaskepulver eller flydende vask",
+      "heading": "REMA 1000 Panerede fisk eller grønlandske rejer",
       "price": 20,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "REMA 1000 Pålægschokolade",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Knorr Dinner kit",
-      "price": 18,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Them ost",
+      "heading": "Mammen ost",
       "price": 39,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "L'OR kaffekapsler, Café Noir eller Gevalia instant",
-      "price": 69,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Tex Mex",
-      "price": 5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Graasten Sønderjyske Fristelser eller K-salat",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Røget hamburgerryg i net",
-      "price": 22.95,
-      "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Ekstra jomfruolivenolie",
-      "price": 49.95,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Dr. Oetker fromage, mousse eller Karolines Køkken risalamande",
-      "price": 5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Valsemøllen Hvede- eller kagehvedemel",
+      "heading": "Wasa Knækbrød",
       "price": 12,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Plantekøkkenet Plantedrik",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Kyllingekebab eller kyllingestrimler",
+      "heading": "REMA 1000 Frikadeller, karbonader eller middagskødboller",
       "price": 25,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "REMA 1000 Rogn, kippers eller tun",
-      "price": 12,
+      "heading": "REMA 1000 Hakket dansk oksekød med grønt",
+      "price": 29,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Kohberg Proteinbrød",
+      "heading": "REMA 1000 Frilandsgris Skinkeculotte med tomat & ramsløg eller nakkefilet",
+      "price": 79,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Kellogg's Morgenmad",
+      "price": 28,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Vaniljestænger",
       "price": 15,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Klementiner",
+      "price": 10,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Lykkeberg Marinerede, krydder eller hjertesild",
+      "price": 25,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Rødbeder",
+      "price": 5,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Hel dansk kylling",
+      "price": 49,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Gram Slot Pommes frites eller kartofler",
+      "price": 10,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "BUKO Smøreost eller friskost",
+      "price": 12,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Skuresvampe, universalklude, bagepapir, opvaskemiddel eller Schur stegeposer",
+      "price": 5,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Knorr Cup a Soup, bouillon eller fond",
+      "price": 12,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Den Grønne Slagter Pålæg, postej eller kalkunbacon",
+      "price": 10,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Ready To Go Sandwich",
+      "price": 15,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Honningbien Dansk honning",
+      "price": 25,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Kyllingenuggets, pops, wings eller burgerbøffer",
+      "price": 25,
+      "store": "REMA 1000",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "Santa Maria Krydderi",
-      "price": 5,
+      "price": 10,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "REMA 1000 Frilandsgris",
-      "price": 29,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Wasa Snacks",
+      "heading": "Carletti slik",
       "price": 20,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Koldrøget, gravad eller varmrøget laks",
+      "price": 35,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "Appelsiner",
       "price": 12,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Confiterede andelår",
-      "price": 49,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Colgate Tandpasta eller tandbørste",
-      "price": 35,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Toffifee eller Spangsberg New Originals",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Nestlé bar",
-      "price": 5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Pitabrød",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Inspiring Food Thaiboks eller tom yum suppe",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Rynkeby Saft eller drik",
-      "price": 15,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Dansk kalvespidsbryst eller kalvegrydesteg af tykkam",
-      "price": 125,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Julius Hel and",
-      "price": 125,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Lækkert & Nemt Grøntsagsblanding",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Daddelpasta, svesker eller figner med mel",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Haribo Slikpose",
-      "price": 39,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Sukker",
-      "price": 6,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "1664 blanc eller 1664 bière",
-      "price": 5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Cherrytomater",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "LED-lyskæde Til uden- og indendørs brug",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Danske rødspættefileter",
-      "price": 20,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Oreo eller LU kiks",
+      "heading": "Amanda rogn eller Glyngøre tun",
       "price": 14,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Danone Actimel eller Danonino yoghurt",
-      "price": 15,
+      "heading": "REMA 1000 Hel laksefilet",
+      "price": 89,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "REMA 1000 Frilandsgris Leverpostej, kødpølse eller frikadellepølse",
+      "heading": "REMA 1000 Danske rødspættefileter eller kullerloins",
+      "price": 59,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Fairy Opvasketabs",
+      "price": 89,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Jolly sodavand",
+      "price": 3,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Frilandsgris",
+      "price": 29,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Frilandsgris Pølser",
+      "price": 25,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Zendium Tandpasta",
+      "price": 29,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "K-Salat Mayonnaise eller grov remoulade",
       "price": 10,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Casa Modena Italiensk pålæg",
-      "price": 15,
+      "heading": "Vel opvask eller Dun-let skyllemiddel",
+      "price": 22,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "REMA 1000 Frilandsgris Rå dansk rullepølse",
+      "heading": "Clemente Ekstra jomfruolivenolie",
+      "price": 60,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Thisted eller Skanderborg Bryghus øl",
+      "price": 10,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Kalvecuvette eller REMA 1000 danske kalvespareribs",
       "price": 49.95,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Røget hamburgerryg i net",
-      "price": 22.95,
+      "heading": "Anthon Berg Marcipanbrød",
+      "price": 7,
       "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Pickwick Te",
-      "price": 10,
+      "heading": "Bornholmsk tapasost",
+      "price": 12,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "REMA 1000 Laksefileter, danske rødspættefileter eller mørksejfilet",
-      "price": 39,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Pizza snack",
-      "price": 5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Granola",
+      "heading": "REMA 1000 Frilandsgris Frikadeller eller gyros",
       "price": 25,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Carletti Skum",
+      "heading": "OTA Solgryn eller Branflakes",
+      "price": 12,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Libresse hygiejnebind, trusseindlæg eller Tena discreet",
+      "price": 30,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Flødekartofler",
+      "price": 15,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Corny müslibar",
       "price": 5,
       "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Amo Melblanding",
-      "price": 20,
+      "heading": "Thisted Bryghus",
+      "price": 15,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Porre",
+      "heading": "Castus Tørret mango, frugtstænger eller frugtpålæg",
+      "price": 12,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Lasagne, lasagnette, risret, ris og karry eller carbonara",
+      "price": 14,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Willemoes øl",
+      "price": 16,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Nornir Vand med eller uden brus",
       "price": 4,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Grown By Nature Deglet nour dadler",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Sunjoy frugtdrik eller Blue Keld",
-      "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Gustus Sydafrikansk rød-, hvid- eller rosévin",
-      "price": 99,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "REMA 1000 Snacks",
+      "heading": "Blue Keld",
       "price": 5,
       "store": "REMA 1000",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Fazer Chokolade",
-      "price": 35,
+      "heading": "Selleri",
+      "price": 5,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Ørbæk Æblemost",
-      "price": 15,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Bamseline Skyllemiddel",
+      "heading": "GB Jul",
       "price": 25,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "REMA 1000 Hummus",
+      "heading": "Broccoli",
       "price": 10,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Alexos eller Antos oliven",
-      "price": 18,
+      "heading": "Elvital Shampoo eller balsam",
+      "price": 28,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Stor julestjerne",
+      "heading": "Laklys, lysestager eller vase",
+      "price": 29,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Færdigret",
+      "price": 15,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Gavepapir eller gavebånd",
+      "price": 10,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Ingstrup Mejeri XXX ekstra lagret ost 45+",
+      "price": 49,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Broderet dug",
+      "price": 199,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Karen Volf Kage",
+      "price": 10,
+      "store": "REMA 1000",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Leverpostej, kyllingeleverpostej eller Friland baconpostej",
+      "price": 12,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Filet a la mørbrad",
+      "price": 29,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Vanesa Spansk rød-, hvid- eller rosévin",
+      "price": 89,
+      "store": "REMA 1000",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Færdig pastaret",
+      "price": 10,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Frilandsgris Sylte",
       "price": 20,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Skrald-let affaldsposer med snørelukning",
-      "price": 5,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "Tulip Bacon i skiver",
+      "heading": "Bloklys",
       "price": 15,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Confit de Canard",
-      "price": 140,
+      "heading": "Kalender 2027",
+      "price": 99,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Kunstig juletræ på metalfod",
-      "price": 499,
+      "heading": "Klorin Rengøring",
+      "price": 20,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Wokblanding eller rodfrugtmix",
+      "heading": "Kanelsnegl eller Wienerjulebolle",
+      "price": 6,
+      "store": "REMA 1000",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Hjertesalat",
+      "price": 12,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Dansk kalvekød i tern eller -gryderet med grønt",
+      "price": 39,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Rullepølse, hamburgerryg eller spegepølse",
       "price": 15,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "One Edge, State eller Powerade",
+      "heading": "REMA 1000 Chokoladeknas, chokoladekugler eller marshmallows",
+      "price": 20,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Taga Chorizo, salami eller serrano",
+      "price": 9.95,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "REMA 1000 Lækkert & Nemt Italiensk inspireret grøntsagsblanding",
       "price": 10,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Kraftpapir, gavepapir, metalpapir, gavebånd, julebånd eller 12-pak manillamærker",
+      "heading": "Gær",
+      "price": 3,
+      "store": "REMA 1000",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Juleservietter",
       "price": 10,
       "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Gøl Spegepølse eller kødpølse",
+      "heading": "HENRIETTELUND Skrabeæg",
       "price": 10,
-      "store": "REMA 1000",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "COCA-COLA/FANTA/SPRITE Sodavand",
-      "price": 65,
       "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "DANISH CROWN Hakket oksekød med 35 % grøntsager",
@@ -1417,6 +1417,20 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
+      "heading": "MADVÆRKET Flæskesteg",
+      "price": 5.95,
+      "store": "Lidl",
+      "run_from": "2026-12-03T23:00:00+0000",
+      "run_till": "2026-12-04T22:59:59+0000"
+    },
+    {
+      "heading": "MADVÆRKET Økologisk piskefløde eller sødmælk",
+      "price": 12,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
       "heading": "MADVÆRKET Kyllingebrystfilet eller hele -lår med ryg",
       "price": 64.95,
       "store": "Lidl",
@@ -1424,11 +1438,11 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "MOU Suppe",
-      "price": 20,
+      "heading": "PEPSI/FAXE KONDI Sodavand",
+      "price": 8,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MADVÆRKET Piskefløde",
@@ -1438,15 +1452,22 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "MADVÆRKET Hakket oksekød",
-      "price": 72.95,
+      "heading": "MILBONA Letsaltet smør eller smørbar",
+      "price": 9.95,
       "store": "Lidl",
       "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "MILBONA Letsaltet smør eller smørbar",
-      "price": 9.95,
+      "heading": "ANTHON BERG Rå marcipan",
+      "price": 39,
+      "store": "Lidl",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "MADVÆRKET Hakket oksekød",
+      "price": 72.95,
       "store": "Lidl",
       "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
@@ -1459,32 +1480,11 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "PÅGEN Brød",
-      "price": 12,
+      "heading": "MADVÆRKET Hakket oksekød",
+      "price": 25,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "LIBERO Comfort bleer",
-      "price": 49,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "GALLE & JESSEN Pålægschokolade",
-      "price": 20,
-      "store": "Lidl",
-      "run_from": "2026-11-26T23:00:00+0000",
-      "run_till": "2026-11-27T22:59:59+0000"
-    },
-    {
-      "heading": "MADVÆRKET Fraiche eller creme fraiche",
-      "price": 12,
-      "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "HAVBLÅ Hel laksefilet med skind",
@@ -1494,13 +1494,6 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "MADVÆRKET Kyllingelårfilet, -vinger, -overlår med ryg eller -underlår",
-      "price": 20,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
       "heading": "LURPAK Smør eller smørbar",
       "price": 19.95,
       "store": "Lidl",
@@ -1508,11 +1501,32 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "BKI Guld eller Extra kaffe",
-      "price": 25,
+      "heading": "DELUXE Smør med havsalt",
+      "price": 12,
       "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "MERRILD Kaffe",
+      "price": 39,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "BEDSTEMORS Palmin",
+      "price": 20,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "KAROLINES KØKKEN Risalamande",
+      "price": 10,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MADVÆRKET Hel kylling",
@@ -1522,46 +1536,25 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "FERRERO Nutella",
-      "price": 99,
+      "heading": "HIRTSHALS SILD",
+      "price": 25,
       "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "MADVÆRKET Skyr",
-      "price": 18,
+      "heading": "FAVORINA Pebernødder, brunkager eller vaniljekranse",
+      "price": 12,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "CASTELLO Aged gouda, havarti eller havarti med jalapenos",
-      "price": 29,
+      "heading": "ROYAL Øl",
+      "price": 69,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "CULTURA Kefir",
-      "price": 15,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "ANTHON BERG Marcipanbrød",
-      "price": 5,
-      "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "MADVÆRKET Kyllingevinger, -lårfilet, -underlår eller -overlår med ryg",
-      "price": 29.95,
-      "store": "Lidl",
-      "run_from": "2026-09-29T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MADVÆRKET Økologisk smør",
@@ -1571,11 +1564,39 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "DURACELL Batterier",
-      "price": 35,
+      "heading": "MADVÆRKET Kyllingevinger, -lårfilet, -underlår eller -overlår med ryg",
+      "price": 29.95,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-09-29T22:00:00+0000",
+      "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "YOGGI Frugtyoghurt",
+      "price": 12,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Avocado",
+      "price": 15,
+      "store": "Lidl",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "LOTUS Køkkenrulle eller toiletpapir",
+      "price": 20,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "Danske kartofler",
+      "price": 12,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MILBONA Hytteost",
@@ -1599,13 +1620,6 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "PRIMADONNA Spansk ekstra jomfruolivenolie",
-      "price": 59.95,
-      "store": "Lidl",
-      "run_from": "2026-09-29T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
       "heading": "BUTCHER’S Rumpsteak eller entrecote",
       "price": 49.95,
       "store": "Lidl",
@@ -1613,11 +1627,25 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "Hakket oksekød",
-      "price": 29.95,
+      "heading": "PRIMADONNA Spansk ekstra jomfruolivenolie",
+      "price": 59.95,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-09-29T22:00:00+0000",
+      "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "HANSEATIC DELIFOOD Hel lakseside",
+      "price": 69,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "GRIMBERGEN/ JACOBSEN Blonde, Double Ambree eller IPA",
+      "price": 25,
+      "store": "Lidl",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "STEFF HOULBERG Hotdog-, eller bayerske pølser",
@@ -1627,11 +1655,39 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
+      "heading": "CASTELLO Ost",
+      "price": 15,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "BAREBELLS",
+      "price": 16,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
       "heading": "ITALIAMO Pizza",
       "price": 21.95,
       "store": "Lidl",
       "run_from": "2026-09-29T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "BEAUVAIS Herregårdsrødkål",
+      "price": 12.95,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "ACTIMEL Drikkeyoghurt",
+      "price": 29,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MADVÆRKET Hakket oksekød",
@@ -1641,20 +1697,6 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "TUBORG Øl",
-      "price": 59,
-      "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "ODENSE Marcipan",
-      "price": 65,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
       "heading": "BUTCHER’S Nakkefilet",
       "price": 59.9,
       "store": "Lidl",
@@ -1662,25 +1704,32 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "BON GELATI Is",
+      "heading": "MONSTER/RED BULL Energidrik",
       "price": 45,
       "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "DEN GAMLE FABRIK Kirsebærsauce",
-      "price": 25,
+      "heading": "MADVÆRKET Økologisk mælk",
+      "price": 8,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-30T23:00:00+0000",
+      "run_till": "2026-12-01T22:59:59+0000"
     },
     {
-      "heading": "SAVOURY Confit de Canard",
-      "price": 119,
+      "heading": "DELUXE Rødvins-, hvidvinsgløgg eller gløgg med jamaicansk rom",
+      "price": 39,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "MAMMEN Guld skæreost",
+      "price": 99,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MADVÆRKET Grisemørbrad med bimørbrad",
@@ -1690,24 +1739,31 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "TENA/LIBRESSE Bind",
-      "price": 29,
+      "heading": "CLOETTA/SKIPPER'S",
+      "price": 35,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "MADVÆRKET Hakket oksekød",
-      "price": 76.95,
+      "heading": "BEAUVAIS",
+      "price": 20,
       "store": "Lidl",
-      "run_from": "2026-05-02T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MADVÆRKET Kyllingebrystfilet",
       "price": 34.95,
       "store": "Lidl",
       "run_from": "2026-09-29T22:00:00+0000",
+      "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "MADVÆRKET Hakket oksekød",
+      "price": 76.95,
+      "store": "Lidl",
+      "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
@@ -1721,8 +1777,15 @@
       "heading": "MADVÆRKET Flæskesteg",
       "price": 24.95,
       "store": "Lidl",
-      "run_from": "2026-10-25T23:00:00+0000",
+      "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "DALOON Forårsruller",
+      "price": 25,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MADVÆRKET Burgerbøffer af oksekød",
@@ -1739,13 +1802,6 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "FRESHONA Rødkål eller rødbeder i skiver",
-      "price": 10,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
       "heading": "HARVEST BASKET Bølgeskårne pommes frites",
       "price": 9.95,
       "store": "Lidl",
@@ -1756,54 +1812,12 @@
       "heading": "DELUXE Smør med havsalt",
       "price": 14.95,
       "store": "Lidl",
-      "run_from": "2026-10-25T23:00:00+0000",
+      "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "MARS/SNICKERS/ TWIX Isbarer",
-      "price": 29,
-      "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "STELLA ARTOIS/ LEFFE Øl",
-      "price": 10,
-      "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
     },
     {
       "heading": "MADVÆRKET Hakket oksekød",
       "price": 37.95,
-      "store": "Lidl",
-      "run_from": "2026-05-02T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "Risifrutti eller Yoggi",
-      "price": 8,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "MILBONA Madlavningsjævner med fløde",
-      "price": 7.95,
-      "store": "Lidl",
-      "run_from": "2026-09-29T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "PÅLÆGSSLAGTEREN Bacon i skiver",
-      "price": 19.95,
-      "store": "Lidl",
-      "run_from": "2026-05-02T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "MADVÆRKET Hakket grise- og kalvekød",
-      "price": 44.95,
       "store": "Lidl",
       "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
@@ -1823,64 +1837,50 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "MADVÆRKET Hakket grisekød",
-      "price": 37.95,
-      "store": "Lidl",
-      "run_from": "2026-05-02T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "PARADISO Aspargessnitter",
+      "heading": "Klementiner",
       "price": 15,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "MADVÆRKET Hakket kyllingekød",
-      "price": 29.95,
-      "store": "Lidl",
-      "run_from": "2026-09-29T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "Rainforestbanan",
-      "price": 1.75,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "CHEF SELECT Kyllingevinger, -nuggets, -burger eller -schnitzel",
-      "price": 39.95,
-      "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "MADVÆRKET Kyllingeinderfilet",
-      "price": 49.95,
-      "store": "Lidl",
-      "run_from": "2026-09-29T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "Skinkeschnitzel eller medister",
-      "price": 29,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "MADVÆRKET Yoghurt",
-      "price": 11.95,
+      "heading": "MADVÆRKET Hakket grise- og kalvekød",
+      "price": 44.95,
       "store": "Lidl",
       "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "KLOVBORG Danbo",
-      "price": 54.95,
+      "heading": "PÅLÆGSSLAGTEREN Bacon i skiver",
+      "price": 19.95,
+      "store": "Lidl",
+      "run_from": "2026-05-02T22:00:00+0000",
+      "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "DELUXE Pizza",
+      "price": 20,
+      "store": "Lidl",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "3-STJERNET",
+      "price": 8,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "MILBONA Madlavningsjævner med fløde",
+      "price": 7.95,
+      "store": "Lidl",
+      "run_from": "2026-09-29T22:00:00+0000",
+      "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "MADVÆRKET Hakket grisekød",
+      "price": 37.95,
       "store": "Lidl",
       "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
@@ -1893,11 +1893,67 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
+      "heading": "MADVÆRKET Hakket kyllingekød",
+      "price": 29.95,
+      "store": "Lidl",
+      "run_from": "2026-09-29T22:00:00+0000",
+      "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "MADVÆRKET Kyllingeinderfilet",
+      "price": 49.95,
+      "store": "Lidl",
+      "run_from": "2026-09-29T22:00:00+0000",
+      "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "KLOVBORG Danbo",
+      "price": 54.95,
+      "store": "Lidl",
+      "run_from": "2026-05-02T22:00:00+0000",
+      "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "MADVÆRKET Yoghurt",
+      "price": 11.95,
+      "store": "Lidl",
+      "run_from": "2026-05-02T22:00:00+0000",
+      "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "GELATELLI Is i bæger",
+      "price": 35,
+      "store": "Lidl",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
       "heading": "BAKKEDAL Økologisk smør",
       "price": 14.95,
       "store": "Lidl",
       "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "DANSUKKER Flormelis",
+      "price": 8,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "LAY'S/DORITOS Chips",
+      "price": 20,
+      "store": "Lidl",
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "SKIPPER Koldtvandsrejer",
+      "price": 35,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MILBONA Revet mozzarella",
@@ -1907,18 +1963,32 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "SPANGSBERG Flødeboller",
-      "price": 25,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
       "heading": "CHEASY Ost",
       "price": 49.95,
       "store": "Lidl",
       "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "RIBENA Læskedrik",
+      "price": 25,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "NEOPHOS Rengørningsmiddel",
+      "price": 49,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "SANITAS Varmetæppe",
+      "price": 299,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MAMMEN Hytteost",
@@ -1928,25 +1998,25 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "MADVÆRKET Flæskesteg",
-      "price": 19.95,
+      "heading": "MADVÆRKET Dronning Dagmar ost",
+      "price": 65,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "ALESTO Jordnødder, nøddemix eller spanske mandler",
-      "price": 45,
+      "heading": "STRYHN'S",
+      "price": 18,
       "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "DANISH CROWN Burger Boost",
-      "price": 39.95,
+      "heading": "MADVÆRKET 3 x grisemørbrad",
+      "price": 35,
       "store": "Lidl",
-      "run_from": "2026-05-02T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
+      "run_from": "2026-12-02T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MADVÆRKET Nakkekoteletter eller kamkoteletter",
@@ -1956,11 +2026,25 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "KAREN VOLF Pebernødder, vaniljekranse eller brunkager",
+      "heading": "DANISH CROWN Burger Boost",
+      "price": 39.95,
+      "store": "Lidl",
+      "run_from": "2026-05-02T22:00:00+0000",
+      "run_till": "2026-12-31T22:59:59+0000"
+    },
+    {
+      "heading": "KOHBERG Brød",
+      "price": 12,
+      "store": "Lidl",
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
+    },
+    {
+      "heading": "ALESTO Cashew- eller valnødder",
       "price": 20,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "MADVÆRKET Økologiske grov- eller finvalsede havregryn",
@@ -1977,34 +2061,6 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "Grønne kernefri vindruer",
-      "price": 20,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "DELUXE Pistacieis",
-      "price": 25,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "TRATTORIA ALFREDO Stenovnspizza",
-      "price": 40,
-      "store": "Lidl",
-      "run_from": "2026-11-25T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "FREEWAY Sodavand",
-      "price": 6,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
       "heading": "MADVÆRKET Stegeflæsk i skiver",
       "price": 29.95,
       "store": "Lidl",
@@ -2012,53 +2068,25 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "MADVÆRKET Ribeyefilet",
-      "price": 99.95,
+      "heading": "BELBAKE Mandelmel eller -splitter",
+      "price": 24.95,
       "store": "Lidl",
-      "run_from": "2026-05-02T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "Hindbær",
-      "price": 15,
+      "heading": "Amaryllis",
+      "price": 35,
       "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
-      "heading": "BELBAKE Hvedemel",
-      "price": 9.95,
+      "heading": "Brune champignoner",
+      "price": 12,
       "store": "Lidl",
-      "run_from": "2026-10-25T23:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "MADVÆRKET Yoghurt naturel",
-      "price": 9.95,
-      "store": "Lidl",
-      "run_from": "2026-09-29T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "HAVBLÅ Hel laksefilet med skind",
-      "price": 99.95,
-      "store": "Lidl",
-      "run_from": "2026-09-29T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "MILBONA Revet mozzarella",
-      "price": 29.95,
-      "store": "Lidl",
-      "run_from": "2026-05-02T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "QUAKER Cruesli mørk chokolade",
-      "price": 29.95,
-      "store": "Lidl",
-      "run_from": "2026-09-29T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
+      "run_from": "2026-11-28T23:00:00+0000",
+      "run_till": "2026-12-05T22:59:59+0000"
     },
     {
       "heading": "ROSE Hel kylling",
@@ -2068,39 +2096,11 @@
       "run_till": "2026-12-31T22:59:59+0000"
     },
     {
-      "heading": "MILBONA Kakaomælk",
+      "heading": "BELBAKE Hvedemel",
       "price": 9.95,
       "store": "Lidl",
-      "run_from": "2026-10-25T23:00:00+0000",
+      "run_from": "2026-05-02T22:00:00+0000",
       "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "MILBONA Græsk yoghurt",
-      "price": 14.95,
-      "store": "Lidl",
-      "run_from": "2026-09-29T22:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "MADVÆRKET Danbo skiveost",
-      "price": 19.95,
-      "store": "Lidl",
-      "run_from": "2026-10-25T23:00:00+0000",
-      "run_till": "2026-12-31T22:59:59+0000"
-    },
-    {
-      "heading": "VEL Opvaskemiddel",
-      "price": 22,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
-    },
-    {
-      "heading": "DELUXE Frisk pasta",
-      "price": 15,
-      "store": "Lidl",
-      "run_from": "2026-11-21T23:00:00+0000",
-      "run_till": "2026-11-28T22:59:59+0000"
     }
   ]
 }
